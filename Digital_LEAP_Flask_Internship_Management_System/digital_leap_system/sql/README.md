@@ -1,0 +1,1 @@
+Run schema.sql against a new PostgreSQL database using pgAdmin Query Tool or Supabase SQL Editor. The application ORM models are aligned to the table structure. Do not run this script against a populated production database without a backup.

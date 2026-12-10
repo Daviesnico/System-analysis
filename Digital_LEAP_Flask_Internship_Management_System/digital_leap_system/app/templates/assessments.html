@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h2>Assessments</h2><section class="panel space table-wrap"><table><tr><th>Placement</th><th>Score</th><th>Comments</th></tr>{% for a in records %}<tr><td>{{ a.placement_id }}</td><td>{{ a.score }}</td><td>{{ a.comments }}</td></tr>{% else %}<tr><td colspan="3">No records yet.</td></tr>{% endfor %}</table></section>{% endblock %}
